@@ -1,0 +1,21 @@
+name: researcher
+version: 1.0.0
+description: "Research specialist — source-based investigations, document discovery, repo analysis."
+hermes_requires: ">=0.12.0"
+author: "Iván"
+license: "MIT"
+
+env_requires:
+  - name: OPENCODE_GO_API_KEY
+    description: "OpenCode Go API key for model access"
+    required: true
+  - name: TELEGRAM_BOT_TOKEN
+    description: "Telegram bot token for gateway"
+    required: true
+  - name: BRAVE_API_KEY
+    description: "Brave Search API key for web search"
+    required: true
+  - name: FIRECRAWL_API_KEY
+    description: "Firecrawl API key for deep web extraction"
+    required: false
+    default: ""
